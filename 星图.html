@@ -1,0 +1,60 @@
+<!DOCTYPE html><html data-framework="react" data-version="7" data-localstorage-bridge="kv-v1"><head>
+<script>
+console.log('[FLASH APP] boot');
+window.__fullscreen = false;
+window.addEventListener('message', function(event) {
+    const data = event && event.data;
+    if (!data) {
+        return;
+    }
+    if (data.type === 'FLASH_APP_FULLSCREEN') {
+        if (typeof data.value === 'boolean') {
+            window.__fullscreen = data.value;
+            return;
+        }
+        if (data.action === 'zoomin') {
+            window.__fullscreen = true;
+            return;
+        }
+        if (data.action === 'zoomout') {
+            window.__fullscreen = false;
+            return;
+        }
+    }
+});
+</script>
+<meta name="flash-app-html-url" content="https://render.lingguangcontent.com/p/lingguang/0a-69d5f63efc0c94becec7b433/index.html"><script>window.__flashAppLocalStorageBridgeConfig = {"enabled":true,"mode":"kv-v1","storageKey":"__flash_app_localstorage_bridge_snapshot_v1__","storageNamespace":"flashapp-a28eb5f970a74d04","artifactId":"flashapp-a28eb5f970a74d04","artifactVersion":"75","htmlUrl":"https://render.lingguangcontent.com/p/lingguang/0a-69d5f63efc0c94becec7b433/index.html","snapshot":{}};</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>灵光闪应用</title>
+    <base href="https://render.lingguangobjects.com/p/yuyan/200031800001266498/">
+    <link href="https://gw.alipayobjects.com/render/p/yuyan/180023180003946312/material-icons.css" rel="stylesheet" crossorigin="anonymous">
+    <script>window.injectInfo = { env: "PROD" };</script><script>window.publicPath = "https://render.lingguangobjects.com/p/yuyan/200031800001266498/";</script>
+<script type="module" src="https://render.lingguangobjects.com/p/yuyan/200031800006141604/base/base.js"></script>
+<script type="module" src="https://gw.alipayobjects.com/render/p/yuyan/180023180042934971/AudioContext2.js"></script>
+<script type="module" src="https://gw.alipayobjects.com/render/p/yuyan/180023180042934971/voice-tts-simple.js"></script>
+
+    <script type="module" crossorigin="" src="./assets/index-Dt2Eu-UR.js"></script>
+    <link rel="stylesheet" crossorigin="" href="./assets/index-Jz4Z-mAC.css">
+  <script>
+    window.artifactId = "flashapp-a28eb5f970a74d04";
+    window.artifactVersion = "75";
+    window.trace_id = "0b23274117756298173065006e8194";
+</script>
+<meta http-equiv="Content-Security-Policy" content="
+  script-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: *.alipay.com *.alipayobjects.com  *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  frame-src 'self' data: blob: *.alipay.com *.alipayobjects.com *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  connect-src 'self' data: blob: *.alipay.com *.alipayobjects.com  *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  child-src 'self' data: blob: *.alipay.com *.alipayobjects.com  *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  object-src 'self' data: blob: *.alipay.com *.alipayobjects.com  *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  base-uri 'self' *.alipay.com *.alipayobjects.com *.amap.com *.lingguang.com *.lingguangcontent.com *.lingguangobjects.com;
+  form-action 'none';
+  upgrade-insecure-requests;
+">
+
+</head>
+  <body>
+    <div id="root"></div>
+  
+
+</body></html>
